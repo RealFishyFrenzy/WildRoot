@@ -12,4 +12,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 195d3626ae7dfa141aa1396e9a86fe8a, type: 3}
   m_Name: PondFishPool
   m_EditorClassIdentifier: Assembly-CSharp::FishPool
-  fish: []
+  fish:
+  - animal: {fileID: 11400000, guid: e08a7e040c8202849bef17924dbd6318, type: 2}
+    weight: 1

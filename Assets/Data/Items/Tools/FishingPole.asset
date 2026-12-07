@@ -12,12 +12,12 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 452dedbfe1b2e9d4290e446ec4d9cda3, type: 3}
   m_Name: FishingPole
   m_EditorClassIdentifier: Assembly-CSharp::ToolItem
-  itemName: 
-  icon: {fileID: 0}
-  stackable: 1
-  maxStack: 999
+  itemName: Fishing Pool
+  icon: {fileID: 6579267171599403737, guid: c3c9fd4957393954aba92d912c0586c4, type: 3}
+  stackable: 0
+  maxStack: 1
   consumable: 0
-  toolType: 0
+  toolType: 6
   power: 1
   tier: 0
   unbreakable: 1
