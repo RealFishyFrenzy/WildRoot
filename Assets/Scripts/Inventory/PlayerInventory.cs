@@ -75,6 +75,21 @@ public class PlayerInventory : MonoBehaviour
         return item == null ? 0 : CountInSlots(slots, item);
     }
 
+    // Placement must consume the selected stack, not another stack of the same item.
+    public bool TryConsumeFromSlot(int index, ItemData expectedItem, int amount = 1)
+    {
+        InventorySlot slot = GetSlot(index);
+        if (expectedItem == null || amount <= 0 || slot == null ||
+            slot.item != expectedItem || slot.quantity < amount)
+            return false;
+
+        slot.quantity -= amount;
+        if (slot.quantity == 0)
+            slot.Clear();
+        Changed?.Invoke();
+        return true;
+    }
+
     public bool HasItem(ItemData item, int amount = 1)
     {
         return item != null && amount > 0 && GetQuantity(item) >= amount;

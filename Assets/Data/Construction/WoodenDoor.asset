@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 731a6a1688474e019343b559854517b4, type: 3}
+  m_Name: WoodenDoor
+  m_EditorClassIdentifier: Assembly-CSharp::ConstructionItem
+  itemName: Wooden Door
+  icon: {fileID: -2691500144228160058, guid: ea6dee31018c6e040a17dc07ed9f949e, type: 3}
+  stackable: 1
+  maxStack: 99
+  consumable: 0
+  layer: 1
+  structurePrefab: {fileID: 5827721876337077667, guid: 625811c6305e4a14bf7b2d45daf54b66, type: 3}
+  allowedTerrain: 0100000002000000
+  kind: 3
+  connectedSprites: []
+  doorwaySprites:
+  - {fileID: -2691500144228160058, guid: ea6dee31018c6e040a17dc07ed9f949e, type: 3}
+  - {fileID: -2137998423571882043, guid: ea6dee31018c6e040a17dc07ed9f949e, type: 3}
+  - {fileID: 4630141084255708362, guid: 652e08453ffb7ce4f94406ed10673517, type: 3}
+  - {fileID: -6180763342378488015, guid: 652e08453ffb7ce4f94406ed10673517, type: 3}

@@ -7,6 +7,7 @@ public class PlayerInteraction : MonoBehaviour
     [SerializeField] private LayerMask interactableLayer;
 
     private PlayerMovement playerMovement;
+    public float InteractionDistance => interactionDistance;
 
     private void Awake()
     {
@@ -36,6 +37,20 @@ public class PlayerInteraction : MonoBehaviour
         Vector2 interactionPoint =
             (Vector2)transform.position +
             playerMovement.FacingDirection * interactionDistance;
+
+        // Construction doors remain interactable while open (and therefore non-solid).
+        // Query the grid as well as physics so unrelated colliders cannot mask a doorway.
+        WorldGrid grid = WorldGrid.Instance;
+        if (grid != null)
+        {
+            PlacedConstruction placed = grid.GetConstruction(grid.WorldToCell(interactionPoint), ConstructionLayer.Structure);
+            if (placed != null && placed.Item != null && placed.Item.IsDoor &&
+                Vector2.Distance(transform.position, placed.CellCenter) <= interactionDistance + interactionRadius)
+            {
+                var view = placed.GetComponent<ConstructionView>();
+                if (view != null && view.isActiveAndEnabled) return view;
+            }
+        }
 
         Collider2D hit = Physics2D.OverlapCircle(
             interactionPoint,

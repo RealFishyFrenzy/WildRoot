@@ -1,0 +1,41 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 731a6a1688474e019343b559854517b4, type: 3}
+  m_Name: StoneWall
+  m_EditorClassIdentifier: Assembly-CSharp::ConstructionItem
+  itemName: Stone Wall
+  icon: {fileID: 21300000, guid: 1f4ec67896ec4b17873f21b40992e6af, type: 3}
+  stackable: 1
+  maxStack: 99
+  consumable: 0
+  layer: 1
+  structurePrefab: {fileID: 5827721876337077667, guid: 9f27d447044746b5a1c9cfb3111d6b24, type: 3}
+  allowedTerrain: 0100000002000000
+  kind: 5
+  connectedSprites:
+  - {fileID: 21300000, guid: d38b877cb3d746fab7d5a1d356060cd3, type: 3}
+  - {fileID: 21300000, guid: 997795bf8e734a0d8fb3338fd37f1714, type: 3}
+  - {fileID: 21300000, guid: fd1faec05a434b2f82e4321a01426a30, type: 3}
+  - {fileID: 21300000, guid: e09a886d1e7a444f9e13b53a34236d48, type: 3}
+  - {fileID: 21300000, guid: a1442ee32d844723841ad2f30d06a320, type: 3}
+  - {fileID: 21300000, guid: 162bc0609b384993943a6f03a2e4e998, type: 3}
+  - {fileID: 21300000, guid: c4656a8c453349e9aa6fba9680d57684, type: 3}
+  - {fileID: 21300000, guid: 3aab2ba5cdf644f7b5c20560993c9508, type: 3}
+  - {fileID: 21300000, guid: 3ea3fb274c8b45828b0777bd8ca8834f, type: 3}
+  - {fileID: 21300000, guid: 7f485fc195cb4d4c93ad6cc2177b7e10, type: 3}
+  - {fileID: 21300000, guid: 1f4ec67896ec4b17873f21b40992e6af, type: 3}
+  - {fileID: 21300000, guid: 12bd19d3b5ce45598176ccd08a1cb0bd, type: 3}
+  - {fileID: 21300000, guid: cb17a9e3a98d46a7b34a87a4debdb673, type: 3}
+  - {fileID: 21300000, guid: 06e3311470b84ea29b766646b03eccc8, type: 3}
+  - {fileID: 21300000, guid: b2e215c7aeda44cd9a3c0d7948aeb3ca, type: 3}
+  - {fileID: 21300000, guid: b313e6eb1d044daea3ac277e0d4254de, type: 3}
+  doorwaySprites: []

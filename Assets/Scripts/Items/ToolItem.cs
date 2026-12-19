@@ -16,7 +16,7 @@ public class ToolItem : ItemData
 
     public int Power => power;
     public ToolTier Tier => tier;
-    public bool Unbreakable => unbreakable;
+    public bool Unbreakable => toolType == ToolType.Hammer || unbreakable;
     public int MaximumDurability => System.Math.Max(0, maximumDurability);
     public int DurabilityCostPerUse => System.Math.Max(0, durabilityCostPerUse);
     public bool IsGatheringTool => toolType == ToolType.Axe ||

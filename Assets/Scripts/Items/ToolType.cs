@@ -7,5 +7,6 @@ public enum ToolType
     Hoe,
     WateringCan,
     FishingRod,
-    Net
+    Net,
+    Hammer = 8
 }

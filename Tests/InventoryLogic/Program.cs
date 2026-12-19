@@ -9,6 +9,9 @@ static partial class Program
     {
         RunToolTests();
         RunHandCraftingTests();
+        RunConstructionTests();
+        RunDismantlingTests();
+        RunConstructionWorldTests();
         Run("Stack filling and overflow rejection", () =>
         {
             var item = Item();

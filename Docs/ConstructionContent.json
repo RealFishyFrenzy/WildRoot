@@ -1,0 +1,58 @@
+[
+  {
+    "Name": "Wooden Wall",
+    "Item": "Assets/Data/WoodenWall.asset",
+    "Prefab": "Assets/Prefabs/WoodenWall.prefab",
+    "Recipe": "Assets/Data/Recipes/WoodenWallRecipe.asset",
+    "Cost": 3
+  },
+  {
+    "Name": "Wooden Fence",
+    "Item": "Assets/Data/Construction/WoodenFence.asset",
+    "Prefab": "Assets/Prefabs/Construction/WoodenFence.prefab",
+    "Recipe": "Assets/Data/Recipes/WoodenFenceRecipe.asset",
+    "Cost": 2
+  },
+  {
+    "Name": "Wooden Floor",
+    "Item": "Assets/Data/Construction/WoodenFloor.asset",
+    "Prefab": "Assets/Prefabs/Construction/WoodenFloor.prefab",
+    "Recipe": "Assets/Data/Recipes/WoodenFloorRecipe.asset",
+    "Cost": 2
+  },
+  {
+    "Name": "Wooden Door",
+    "Item": "Assets/Data/Construction/WoodenDoor.asset",
+    "Prefab": "Assets/Prefabs/Construction/WoodenDoor.prefab",
+    "Recipe": "Assets/Data/Recipes/WoodenDoorRecipe.asset",
+    "Cost": 4
+  },
+  {
+    "Name": "Wooden Gate",
+    "Item": "Assets/Data/Construction/WoodenGate.asset",
+    "Prefab": "Assets/Prefabs/Construction/WoodenGate.prefab",
+    "Recipe": "Assets/Data/Recipes/WoodenGateRecipe.asset",
+    "Cost": 3
+  },
+  {
+    "Name": "Stone Wall",
+    "Item": "Assets/Data/Construction/StoneWall.asset",
+    "Prefab": "Assets/Prefabs/Construction/StoneWall.prefab",
+    "Recipe": "Assets/Data/Recipes/StoneWallRecipe.asset",
+    "Cost": 4
+  },
+  {
+    "Name": "Stone Floor",
+    "Item": "Assets/Data/Construction/StoneFloor.asset",
+    "Prefab": "Assets/Prefabs/Construction/StoneFloor.prefab",
+    "Recipe": "Assets/Data/Recipes/StoneFloorRecipe.asset",
+    "Cost": 3
+  },
+  {
+    "Name": "Wooden Roof",
+    "Item": "Assets/Data/Construction/WoodenRoof.asset",
+    "Prefab": "Assets/Prefabs/Construction/WoodenRoof.prefab",
+    "Recipe": "Assets/Data/Recipes/WoodenRoofRecipe.asset",
+    "Cost": 2
+  }
+]

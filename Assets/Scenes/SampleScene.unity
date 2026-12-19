@@ -5461,6 +5461,7 @@ GameObject:
   - component: {fileID: 333856456}
   - component: {fileID: 333856457}
   - component: {fileID: 333856458}
+  - component: {fileID: 333856459}
   m_Layer: 0
   m_Name: Player
   m_TagString: Untagged
@@ -5512,7 +5513,7 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 1, y: 1}
+  m_Size: {x: 0.8, y: 0.8}
   m_EdgeRadius: 0
 --- !u!50 &333856448
 Rigidbody2D:
@@ -5732,8 +5733,8 @@ MonoBehaviour:
     toolInstance:
       definition: {fileID: 0}
       currentDurability: 0
-  - item: {fileID: 0}
-    quantity: 0
+  - item: {fileID: 11400000, guid: 1bd06ca6e3961244eb87669f286290f6, type: 2}
+    quantity: 999
     toolInstance:
       definition: {fileID: 0}
       currentDurability: 0
@@ -5832,6 +5833,24 @@ MonoBehaviour:
   overlay: {fileID: 1457664205}
   promptText: {fileID: 299307554}
   notificationText: {fileID: 1879437031}
+--- !u!114 &333856459
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 333856446}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cac3411b61d742988d5fd16cce547dd3, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ConstructionPlacement
+  placementDistance: 3
+  obstacleLayers:
+    serializedVersion: 2
+    m_Bits: 65
+  previewSortingOrder: 100
+  recoveredItemDropPrefab: {fileID: 7657241960088815776, guid: 9a5176ae7ebe58748a6a9b202aabf1d0, type: 3}
 --- !u!1 &340903528
 GameObject:
   m_ObjectHideFlags: 0
@@ -9974,7 +9993,7 @@ Transform:
   m_GameObject: {fileID: 705407011}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 3.49, y: 1.51, z: 0}
+  m_LocalPosition: {x: 3.49, y: 4.21, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -35574,6 +35593,15 @@ MonoBehaviour:
   - {fileID: 11400000, guid: b469131050853304593c78fefebe534a, type: 2}
   - {fileID: 11400000, guid: 4bef1b3d21586b049b6104ffabf556c6, type: 2}
   - {fileID: 11400000, guid: be2376409742cc841968cdfb0807328d, type: 2}
+  - {fileID: 11400000, guid: 6763075c0342eb44bab29111e3637eb4, type: 2}
+  - {fileID: 11400000, guid: 079ad88367364ab5a1bc5a0a66cab721, type: 2}
+  - {fileID: 11400000, guid: e730e6f54aef46d2bb6a1afaa4227d7f, type: 2}
+  - {fileID: 11400000, guid: d84e2917fcd0459384b1246dfcffef9f, type: 2}
+  - {fileID: 11400000, guid: e94b67040e564944bacd0aebc1f1be24, type: 2}
+  - {fileID: 11400000, guid: ef5c1008cdd74b69855c77f0a7e8f310, type: 2}
+  - {fileID: 11400000, guid: 24cf83098ac84147bf6eff6dada0ba80, type: 2}
+  - {fileID: 11400000, guid: c30ddddffed24f949715da2ff54213a1, type: 2}
+  - {fileID: 11400000, guid: c919b6d82ba34814af4115dbbaebac51, type: 2}
   craftingPage: {fileID: 328730946}
   craftingTab: {fileID: 558610866}
   craftingView: {fileID: 328730948}
@@ -36082,11 +36110,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4993814588667090405, guid: f5bf53c4e272d81419c45413e61d345d, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 1.51
+      value: -4.96
       objectReference: {fileID: 0}
     - target: {fileID: 4993814588667090405, guid: f5bf53c4e272d81419c45413e61d345d, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -2.51
+      value: -2.47
       objectReference: {fileID: 0}
     - target: {fileID: 4993814588667090405, guid: f5bf53c4e272d81419c45413e61d345d, type: 3}
       propertyPath: m_LocalPosition.z
@@ -36472,11 +36500,11 @@ PrefabInstance:
       objectReference: {fileID: 7657241960088815776, guid: 9a5176ae7ebe58748a6a9b202aabf1d0, type: 3}
     - target: {fileID: 3679087681650746777, guid: 3478c3e0f4265b647884c5a7f4633da9, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 1.62
+      value: 4.89
       objectReference: {fileID: 0}
     - target: {fileID: 3679087681650746777, guid: 3478c3e0f4265b647884c5a7f4633da9, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 2.47
+      value: 5.78
       objectReference: {fileID: 0}
     - target: {fileID: 3679087681650746777, guid: 3478c3e0f4265b647884c5a7f4633da9, type: 3}
       propertyPath: m_LocalPosition.z

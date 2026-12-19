@@ -11,10 +11,13 @@ public class PlayerActions : MonoBehaviour
     [SerializeField] private AnimalInfoUI animalInfoUI;
 
     private PlayerInteraction playerInteraction;
+    private ConstructionPlacement constructionPlacement;
 
     private void Awake()
     {
         playerInteraction = GetComponent<PlayerInteraction>();
+        constructionPlacement = GetComponent<ConstructionPlacement>();
+        constructionPlacement?.Bind(hotbar);
     }
 
     private void Update()
@@ -68,6 +71,9 @@ public class PlayerActions : MonoBehaviour
             playerInteraction?.TryInteract();
             return;
         }
+
+        if (constructionPlacement != null && constructionPlacement.HandleConstructionInput())
+            return;
 
         if (Input.GetMouseButtonDown(1))
         {
@@ -149,6 +155,24 @@ public class PlayerActions : MonoBehaviour
 
         if (item == null)
             return;
+
+        if (item is ToolItem hammer && hammer.toolType == ToolType.Hammer)
+        {
+            if (constructionPlacement == null || !constructionPlacement.isActiveAndEnabled || Camera.main == null)
+                GameplayNotifications.Show("Construction dismantling is not configured.", "construction-placement");
+            else
+                constructionPlacement.TryDismantle(inventory, Camera.main.ScreenToWorldPoint(Input.mousePosition));
+            return;
+        }
+
+        if (item is ConstructionItem)
+        {
+            if (constructionPlacement == null || !constructionPlacement.isActiveAndEnabled || Camera.main == null)
+                GameplayNotifications.Show("Construction placement is not configured.", "construction-placement");
+            else
+                constructionPlacement.TryPlace(inventory, hotbar, Camera.main.ScreenToWorldPoint(Input.mousePosition));
+            return;
+        }
 
         ToolInstance toolState = hotbar.SelectedInventorySlot?.ToolState;
         if (item is ToolItem gatheringTool && gatheringTool.IsGatheringTool &&

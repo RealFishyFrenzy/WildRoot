@@ -29,7 +29,7 @@ public class PlayerMovement : MonoBehaviour
 
     private void Update()
     {
-        if (!PlayerController.Instance.ControlsEnabled || movementLocked)
+        if (PlayerController.Instance == null || !PlayerController.Instance.ControlsEnabled || movementLocked)
         {
             movement = Vector2.zero;
             return;
@@ -48,12 +48,16 @@ public class PlayerMovement : MonoBehaviour
 
     private void FixedUpdate()
     {
-        if (!PlayerController.Instance.ControlsEnabled || movementLocked)
+        if (rb == null) return;
+        if (PlayerController.Instance == null || !PlayerController.Instance.ControlsEnabled || movementLocked)
         {
             movement = Vector2.zero;
+            rb.linearVelocity = Vector2.zero;
             return;
         }
 
+        // MovePosition owns velocity for this frame; don't carry collision impulses into idle movement.
+        rb.linearVelocity = Vector2.zero;
         rb.MovePosition(rb.position + movement * moveSpeed * Time.fixedDeltaTime);
     }
 }

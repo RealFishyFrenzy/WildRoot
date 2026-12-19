@@ -14,6 +14,16 @@
     <Compile Include="UnityStubs.cs" />
     <Compile Include="ToolTests.cs" />
     <Compile Include="HandCraftingTests.cs" />
+    <Compile Include="ConstructionTests.cs" />
+    <Compile Include="DismantlingTests.cs" />
+    <Compile Include="ConstructionWorldTests.cs" />
+    <Compile Include="../../Assets/Scripts/World/ConstructionRecovery.cs" />
+    <Compile Include="../../Assets/Scripts/World/PlacedConstruction.cs" />
+    <Compile Include="../../Assets/Scripts/Items/ConstructionItem.cs" />
+    <Compile Include="../../Assets/Scripts/World/ConstructionLayer.cs" />
+    <Compile Include="../../Assets/Scripts/World/ConstructionCells.cs" />
+    <Compile Include="../../Assets/Scripts/World/ConstructionKind.cs" />
+    <Compile Include="../../Assets/Scripts/World/ConstructionRecord.cs" />
     <Compile Include="../../Assets/Scripts/Inventory/PlayerInventory.cs" />
     <Compile Include="../../Assets/Scripts/Inventory/InventorySlot.cs" />
     <Compile Include="../../Assets/Scripts/Items/ItemData.cs" />

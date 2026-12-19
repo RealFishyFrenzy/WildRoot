@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 438c6452879b88041b3ab8f27ed28d7a, type: 3}
+  m_Name: StoneWallRecipe
+  m_EditorClassIdentifier: Assembly-CSharp::CraftingRecipe
+  recipeName: Stone Wall
+  context: 1
+  ingredients:
+  - item: {fileID: 11400000, guid: 720126e1a5ff2b244a55cf21fa0729be, type: 2}
+    amount: 4
+  outputItem: {fileID: 11400000, guid: 5989f7884be54180a6cf2f54bfd887a3, type: 2}
+  outputAmount: 1

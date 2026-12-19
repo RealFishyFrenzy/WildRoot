@@ -21,11 +21,18 @@ public class TerrainManager : MonoBehaviour
 
     public TerrainType GetTerrainType(Vector3 worldPosition)
     {
+        if (groundTilemap == null)
+            return TerrainType.None;
+
         Vector3Int cellPosition =
             groundTilemap.WorldToCell(worldPosition);
 
         TileBase tile =
             groundTilemap.GetTile(cellPosition);
+
+        // Empty cells must not match an unassigned terrain tile reference.
+        if (tile == null)
+            return TerrainType.None;
 
         if (tile == grassTile)
             return TerrainType.Grass;

@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 731a6a1688474e019343b559854517b4, type: 3}
+  m_Name: WoodenRoof
+  m_EditorClassIdentifier: Assembly-CSharp::ConstructionItem
+  itemName: Wooden Roof
+  icon: {fileID: 21300000, guid: e9b162b4b92f05a44aab513d9814783b, type: 3}
+  stackable: 1
+  maxStack: 99
+  consumable: 0
+  layer: 2
+  structurePrefab: {fileID: 5827721876337077667, guid: 2462b382ccb142feb5080db70bdfe133, type: 3}
+  allowedTerrain: 0100000002000000
+  kind: 7
+  connectedSprites: []
+  doorwaySprites: []
